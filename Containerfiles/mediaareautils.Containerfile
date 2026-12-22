@@ -11,6 +11,7 @@ WORKDIR /data
 
 ENV UTILS=/data/MediaArea-Utils
 ENV BANG=/data/bangsh/bang
+ENV HOME=/root
 
 RUN DEBIAN_FRONTEND=noninteractive apt-get update -y
 RUN DEBIAN_FRONTEND=noninteractive apt-get upgrade -y
